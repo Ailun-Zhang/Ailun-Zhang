@@ -20,6 +20,7 @@ My interests are theoretical cosmology, effective field theory, and quantum grav
 
 ## Publications and preprints
 
+- **A. Zhang**, *Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown*, [arXiv:2612.07949](https://arxiv.org/abs/2612.07949) (2026). Follows arXiv:2612.01349 and arXiv:2611.39093 on horizon resonances.
 - **A. Zhang**, *Horizon Resonances Give Black Holes Cubic Love Numbers*, [arXiv:2612.01349](https://arxiv.org/abs/2612.01349) (2026). Companion letter to arXiv:2611.39093.
 - **A. Zhang** and Y. Zhou, *Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi–Yau compactifications*, [arXiv:2611.39093](https://arxiv.org/abs/2611.39093) (2026).
 - **A. Zhang** and Y. Zhou, *Entanglement between distant spins in a polarized magnet forms a d-wave clover*, [arXiv:2611.32190](https://arxiv.org/abs/2611.32190) (2026).
@@ -42,6 +43,7 @@ My interests are theoretical cosmology, effective field theory, and quantum grav
 | [casimir-cosmology](https://github.com/Ailun-Zhang/casimir-cosmology) | Code and data for arXiv:2610.24905 and arXiv:2610.28704 ([Zenodo](https://doi.org/10.5281/zenodo.23434067)) |
 | [horizon-resonances](https://github.com/Ailun-Zhang/horizon-resonances) | Code and data for arXiv:2611.39093: horizon resonances and non-BPS black holes in Calabi–Yau compactifications |
 | [cubic-love-numbers](https://github.com/Ailun-Zhang/cubic-love-numbers) | Code and data for arXiv:2612.01349: cubic Love numbers of black holes |
+| [odd-order-overtone-resonances](https://github.com/Ailun-Zhang/odd-order-overtone-resonances) | Code and data for arXiv:2612.07949: odd-order nonlinear overtone resonances in black hole ringdown |
 
 ## Teaching and service
 
