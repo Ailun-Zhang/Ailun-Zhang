@@ -4,7 +4,7 @@ Graduate student in theoretical physics at the **Perimeter Institute for Theoret
 
 My interests are theoretical cosmology, effective field theory, and quantum gravity: the cosmological constant and dark energy, the early universe and vacuum stability, mathematical relativity, black holes (horizons, tidal response and dynamics), ultralight dark matter, and entanglement in quantum many-body systems.
 
-[ailunzhang.com](https://ailunzhang.com) · [INSPIRE-HEP](https://inspirehep.net/authors/3121237) · [ORCID](https://orcid.org/0009-0000-1187-0755) · [Email](mailto:Alan.Zhang3@outlook.com)
+[ailunzhang.com](https://ailunzhang.com) · [INSPIRE-HEP](https://inspirehep.net/authors/3121237) · [ORCID](https://orcid.org/0009-0000-1187-0755) · [Perimeter Institute](https://perimeterinstitute.ca/people/alan-zhang) · [Email](mailto:Alan.Zhang3@outlook.com)
 
 ## Education
 
