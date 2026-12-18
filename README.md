@@ -6,6 +6,8 @@ My interests are theoretical cosmology, effective field theory, and quantum grav
 
 [ailunzhang.com](https://ailunzhang.com) · [INSPIRE-HEP](https://inspirehep.net/authors/3121237) · [ORCID](https://orcid.org/0009-0000-1187-0755) · [Perimeter Institute](https://perimeterinstitute.ca/people/alan-zhang) · [Email](mailto:Alan.Zhang3@outlook.com)
 
+**Featured:** [*Cubic Love Numbers of Kerr-Newman Black Holes*](https://doi.org/10.5281/zenodo.25248655). Turn the octupole of an applied tide once around a spinning black hole: a peak of the cubic response advances by 120° below *a*/*M* = √(56/179) ≈ 0.559 and retreats by 120° above it. [Interactive figure](https://ailun-zhang.github.io/kerr-newman-love-numbers/) · [code](https://github.com/Ailun-Zhang/kerr-newman-love-numbers)
+
 ## Education
 
 - **Perimeter Institute for Theoretical Physics & McMaster University** (Sep 2026 – present)  
@@ -20,6 +22,9 @@ My interests are theoretical cosmology, effective field theory, and quantum grav
 
 ## Publications and preprints
 
+- **A. Zhang**, *Cubic Love Numbers of Kerr-Newman Black Holes*, Zenodo preprint (2026), [doi:10.5281/zenodo.25248655](https://doi.org/10.5281/zenodo.25248655).
+- **A. Zhang**, *The Quantum Memory Cost of Universal Entanglement Distillation*, Zenodo preprint (2026), [doi:10.5281/zenodo.25188344](https://doi.org/10.5281/zenodo.25188344).
+- **A. Zhang**, *Slow gravitational decays without quasinormal poles in near-extremal Kerr*, Zenodo preprint (2026), [doi:10.5281/zenodo.25179425](https://doi.org/10.5281/zenodo.25179425).
 - **A. Zhang**, *Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown*, [arXiv:2612.07949](https://arxiv.org/abs/2612.07949) (2026). Follows arXiv:2612.01349 and arXiv:2611.39093 on horizon resonances.
 - **A. Zhang**, *Horizon Resonances Give Black Holes Cubic Love Numbers*, [arXiv:2612.01349](https://arxiv.org/abs/2612.01349) (2026). Companion letter to arXiv:2611.39093.
 - **A. Zhang** and Y. Zhou, *Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi–Yau compactifications*, [arXiv:2611.39093](https://arxiv.org/abs/2611.39093) (2026).
@@ -44,6 +49,8 @@ My interests are theoretical cosmology, effective field theory, and quantum grav
 | [horizon-resonances](https://github.com/Ailun-Zhang/horizon-resonances) | Code and data for arXiv:2611.39093: horizon resonances and non-BPS black holes in Calabi–Yau compactifications |
 | [cubic-love-numbers](https://github.com/Ailun-Zhang/cubic-love-numbers) | Code and data for arXiv:2612.01349: cubic Love numbers of black holes |
 | [odd-order-overtone-resonances](https://github.com/Ailun-Zhang/odd-order-overtone-resonances) | Code and data for arXiv:2612.07949: odd-order nonlinear overtone resonances in black hole ringdown |
+| [universal-entanglement-distillation](https://github.com/Ailun-Zhang/universal-entanglement-distillation) | Code, data and Lean proofs for *The Quantum Memory Cost of Universal Entanglement Distillation* ([Zenodo](https://doi.org/10.5281/zenodo.25188344)) |
+| [kerr-newman-love-numbers](https://github.com/Ailun-Zhang/kerr-newman-love-numbers) | Code, data and [interactive figures](https://ailun-zhang.github.io/kerr-newman-love-numbers/) for *Cubic Love Numbers of Kerr-Newman Black Holes* ([Zenodo](https://doi.org/10.5281/zenodo.25248655)) |
 
 ## Teaching and service
 
