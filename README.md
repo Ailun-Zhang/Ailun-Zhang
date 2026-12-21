@@ -23,6 +23,8 @@ My interests are theoretical cosmology, effective field theory, and quantum grav
 ## Publications and preprints
 
 - **A. Zhang**, *Cubic Love Numbers of Kerr-Newman Black Holes*, Zenodo preprint (2026), [doi:10.5281/zenodo.25248655](https://doi.org/10.5281/zenodo.25248655).
+- **A. Zhang**, *A Radiative Null Test for Cubic Love Numbers of Kerr Black Holes*, Zenodo preprint (2026), [doi:10.5281/zenodo.25456386](https://doi.org/10.5281/zenodo.25456386). Companion to doi:10.5281/zenodo.25248655.
+- **A. Zhang**, *Probing Cubic Love Numbers through Black Hole Absorption*, Zenodo preprint (2026), [doi:10.5281/zenodo.25456419](https://doi.org/10.5281/zenodo.25456419). Companion to doi:10.5281/zenodo.25248655.
 - **A. Zhang**, *The Quantum Memory Cost of Universal Entanglement Distillation*, Zenodo preprint (2026), [doi:10.5281/zenodo.25188344](https://doi.org/10.5281/zenodo.25188344).
 - **A. Zhang**, *Slow gravitational decays without quasinormal poles in near-extremal Kerr*, Zenodo preprint (2026), [doi:10.5281/zenodo.25179425](https://doi.org/10.5281/zenodo.25179425).
 - **A. Zhang**, *Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown*, [arXiv:2612.07949](https://arxiv.org/abs/2612.07949) (2026). Follows arXiv:2612.01349 and arXiv:2611.39093 on horizon resonances.
@@ -49,8 +51,11 @@ My interests are theoretical cosmology, effective field theory, and quantum grav
 | [horizon-resonances](https://github.com/Ailun-Zhang/horizon-resonances) | Code and data for arXiv:2611.39093: horizon resonances and non-BPS black holes in Calabi–Yau compactifications |
 | [cubic-love-numbers](https://github.com/Ailun-Zhang/cubic-love-numbers) | Code and data for arXiv:2612.01349: cubic Love numbers of black holes |
 | [odd-order-overtone-resonances](https://github.com/Ailun-Zhang/odd-order-overtone-resonances) | Code and data for arXiv:2612.07949: odd-order nonlinear overtone resonances in black hole ringdown |
+| [near-extremal-kerr-decays](https://github.com/Ailun-Zhang/near-extremal-kerr-decays) | Calculations, data and Lean proofs for *Slow gravitational decays without quasinormal poles in near-extremal Kerr* ([Zenodo](https://doi.org/10.5281/zenodo.25179425)) |
 | [universal-entanglement-distillation](https://github.com/Ailun-Zhang/universal-entanglement-distillation) | Code, data and Lean proofs for *The Quantum Memory Cost of Universal Entanglement Distillation* ([Zenodo](https://doi.org/10.5281/zenodo.25188344)) |
 | [kerr-newman-love-numbers](https://github.com/Ailun-Zhang/kerr-newman-love-numbers) | Code, data and [interactive figures](https://ailun-zhang.github.io/kerr-newman-love-numbers/) for *Cubic Love Numbers of Kerr-Newman Black Holes* ([Zenodo](https://doi.org/10.5281/zenodo.25248655)) |
+| [kerr-love-number-pulses](https://github.com/Ailun-Zhang/kerr-love-number-pulses) | Code, data and an [interactive pulse experiment](https://ailun-zhang.github.io/kerr-newman-love-numbers/?chi=critical&r=weak&psi=0#pulse) for *A Radiative Null Test for Cubic Love Numbers of Kerr Black Holes* ([Zenodo](https://doi.org/10.5281/zenodo.25456386)) |
+| [kerr-love-number-inspirals](https://github.com/Ailun-Zhang/kerr-love-number-inspirals) | Code and data for *Probing Cubic Love Numbers through Black Hole Absorption*: cubic response maps and simulated eccentric inspirals ([Zenodo](https://doi.org/10.5281/zenodo.25456419)) |
 
 ## Teaching and service
 
